@@ -1,3 +1,5 @@
+# OverTheWire Bandit 7–12
+
 ## Bandit 7
 
 **Connect:**
@@ -28,6 +30,8 @@ ssh bandit8@bandit.labs.overthewire.org -p 2220
 ```
 
 **Password:** `VR1ljMayciFxbnUokuQmJFw6QC9VKtub`
+
+**Session:**
 
 ```console
 bandit8@bandit:~$ ls
@@ -148,6 +152,8 @@ ssh bandit9@bandit.labs.overthewire.org -p 2220
 ```
 
 **Password:** `EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl`
+
+**Session:**
 
 ```console
 bandit9@bandit:~$ ls
@@ -409,3 +415,130 @@ The password is GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
 ```
 
 > **Password for Bandit 12:** `GROozWPO8QyN0mGrjUkID0WCYkZiQxrN`
+
+## Bandit 12
+
+**Connect:**
+
+```bash
+ssh bandit12@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `GROozWPO8QyN0mGrjUkID0WCYkZiQxrN`
+
+**Session:**
+
+```console
+bandit12@bandit:~$ ls
+data.txt
+bandit12@bandit:~$ file data.txt
+data.txt: ASCII text
+bandit12@bandit:~$ cat data.txt
+00000000: 1f8b 0808 0106 de6a 0203 6461 7461 322e  .......j..data2.
+00000010: 6269 6e00 0144 02bb fd42 5a68 3931 4159  bin..D...BZh91AY
+00000020: 2653 59a8 daa2 ec00 0018 7fff ffeb d7ea  &SY.............
+...
+bandit12@bandit:~$ cd /tmp
+
+bandit12@bandit:/tmp$ mkdir test
+bandit12@bandit:~$ cd /tmp/test
+bandit12@bandit:/tmp/test$ ls
+bandit12@bandit:/tmp/test$ cp ~/data.txt .
+bandit12@bandit:/tmp/test$ ls
+data.txt
+bandit12@bandit:/tmp/test$ mv data.txt data2.bin
+bandit12@bandit:/tmp/test$ ls
+data2.bin
+bandit12@bandit:/tmp/test$ file data2.bin
+data2.bin: ASCII text
+bandit12@bandit:/tmp/test$ type da
+dash  date
+bandit12@bandit:/tmp/test$ type data2.bin
+-bash: type: data2.bin: not found
+bandit12@bandit:/tmp/test$ mv data2.bin data.txt
+bandit12@bandit:/tmp/test$ hex
+Command 'hex' not found, but can be installed with:
+apt install basez
+Please ask your administrator.
+bandit12@bandit:/tmp/test$ man xxd
+bandit12@bandit:/tmp/test$ cat data.txt | xxd -r                                                    �C &�@򍩍��inD��BZh91AY&SY�ڢ���������ۿ��������ߧ���w?�3������;Vh����4�4��
+��L�h�z�h2@zj44
+F��=C@����h
+           d�8H�z(P�oO|�,!�
+...
+bandit12@bandit:/tmp/test$ cat data.txt | xxd -r > data2.txt
+bandit12@bandit:/tmp/test$ ls
+data.txt  data2.txt
+bandit12@bandit:/tmp/test$ file data2.txt
+data2.txt: gzip compressed data, was "data2.bin", last modified: Sun Oct 25 13:37:05 2026, max compression, from Unix, original size modulo 2^32 580
+bandit12@bandit:/tmp/test$ man gunzip
+bandit12@bandit:/tmp/test$ ls
+data.txt  data2.txt
+bandit12@bandit:/tmp/test$ mv data2.txt data.gzip
+bandit12@bandit:/tmp/test$ mv data.gzip data.gz
+bandit12@bandit:/tmp/test$ gzip -d data.gz
+bandit12@bandit:/tmp/test$ ls
+data  data.txt
+bandit12@bandit:/tmp/test$ type data
+-bash: type: data: not found
+bandit12@bandit:/tmp/test$ file data
+data: bzip2 compressed data, block size = 900k
+bandit12@bandit:/tmp/test$ man bzip
+No manual entry for bzip
+bandit12@bandit:/tmp/test$ man bz
+No manual entry for bz
+bandit12@bandit:/tmp/test$ man bzip2
+bandit12@bandit:/tmp/test$ mv data data.bzip2
+bandit12@bandit:/tmp/test$ man bzip2
+bandit12@bandit:/tmp/test$ mv data.bzip2 data.bz
+bandit12@bandit:/tmp/test$ mv data.bz data.bzip
+bandit12@bandit:/tmp/test$ mv data.bzip data.bz2
+bandit12@bandit:/tmp/test$ bzip2 -d data.bz2
+bandit12@bandit:/tmp/test$ ls
+data  data.txt
+bandit12@bandit:/tmp/test$ file data
+data: gzip compressed data, was "data4.bin", last modified: Sun Oct 25 13:37:05 2026, max compression, from Unix, original size modulo 2^32 20480
+bandit12@bandit:/tmp/test$ mv data data.gz
+bandit12@bandit:/tmp/test$ gzzip -d data.gz
+Command 'gzzip' not found, did you mean:
+  command 'gzip' from deb gzip (1.14-1~exp2ubuntu1.1)
+Try: apt install <deb name>
+bandit12@bandit:/tmp/test$ gzip -d data.gz
+bandit12@bandit:/tmp/test$ ls
+data  data.txt
+bandit12@bandit:/tmp/test$ file data
+data: POSIX tar archive (GNU)
+bandit12@bandit:/tmp/test$ mv data data.tar
+bandit12@bandit:/tmp/test$ tar -xvf data.tar
+data5.bin
+bandit12@bandit:/tmp/test$ file data5.bin
+data5.bin: POSIX tar archive (GNU)
+bandit12@bandit:/tmp/test$ ls
+data.tar  data.txt  data5.bin
+bandit12@bandit:/tmp/test$ mv data5.bin data.tar
+bandit12@bandit:/tmp/test$ tar -xvf data.tar
+data6.bin
+bandit12@bandit:/tmp/test$ file data6.bin
+data6.bin: bzip2 compressed data, block size = 900k
+bandit12@bandit:/tmp/test$ mv data6.bin data.bz2
+bandit12@bandit:/tmp/test$ bzip2 -d data.bz2
+bandit12@bandit:/tmp/test$ ls
+data  data.tar  data.txt
+bandit12@bandit:/tmp/test$ file data
+data: POSIX tar archive (GNU)
+bandit12@bandit:/tmp/test$ mv data data.tar
+bandit12@bandit:/tmp/test$ tar -xvf data.tar
+data8.bin
+bandit12@bandit:/tmp/test$ file data8.bin
+data8.bin: gzip compressed data, was "data9.bin", last modified: Sun Oct 25 13:37:05 2026, max compression, from Unix, original size modulo 2^32 49
+bandit12@bandit:/tmp/test$ mv data8.bin data.gz
+bandit12@bandit:/tmp/test$ gzip -d data.gz
+bandit12@bandit:/tmp/test$ ls
+data  data.tar  data.txt
+bandit12@bandit:/tmp/test$ file data
+data: ASCII text
+bandit12@bandit:/tmp/test$ cat data
+The password is qQYQiHOBPR8zR61qxYqX45quvihF2uzk
+```
+
+> **Password for Bandit 13:** `qQYQiHOBPR8zR61qxYqX45quvihF2uzk`
