@@ -125,3 +125,55 @@ bandit4@bandit:~/inhere$ file ./-file0*
 bandit4@bandit:~/inhere$ cat ./-file07
 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
 ```
+
+## Bandit 5
+
+**Connect:**
+
+```bash
+ssh bandit5@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG`
+
+**Session:**
+
+```console
+bandit5@bandit:~$ ls
+inhere
+bandit5@bandit:~$ cd inhere/
+bandit5@bandit:~/inhere$ ls -la
+total 88
+drwxr-x--- 22 root bandit5 4096 Oct 25 13:37 .
+drwxr-xr-x  3 root root    4096 Oct 25 13:37 ..
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere00
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere01
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere02
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere03
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere04
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere05
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere06
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere07
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere08
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere09
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere10
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere11
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere12
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere13
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere14
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere15
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere16
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere17
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere18
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere19
+bandit5@bandit:~/inhere$ ls maybehere00
+-file1  -file2  -file3  spaces file1  spaces file2  spaces file3
+bandit5@bandit:~/inhere$ man find
+bandit5@bandit:~/inhere$ find . -executable \! -executable -size 1033c
+bandit5@bandit:~/inhere$ find . -size 1033c
+./maybehere07/.file2
+bandit5@bandit:~/inhere$ ls -l ./maybehere07/.file2
+-rw-r----- 1 root bandit5 1033 Oct 25 13:37 ./maybehere07/.file2
+bandit5@bandit:~/inhere$ cat ./maybehere07/.file2
+pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
+```
