@@ -138,3 +138,228 @@ bandit8@bandit:~$ cat data.txt | sort | uniq -c
 ```
 
 > **Password for Bandit 9:** `EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl`
+
+## Bandit 9
+
+**Connect:**
+
+```bash
+ssh bandit9@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl`
+
+```console
+bandit9@bandit:~$ ls
+data.txt
+bandit9@bandit:~$ cat data.txt
+v����n�Z.|H�.��	l��ŕxg���o<�,�ȫ)
+�����!�                         M25�
+       �*IsU
+            ҧ䃘�[i��ΥU����_WnZ�_k��ĳ*�t�3����u���!��Uo���r�*_5���T�9-�OS�&�b�=a�ׅƞ�]S�=�tv3$Y����a��%�
+...
+bandit9@bandit:~$ cat data.txt | strings
+Z.|H
+*IsU
+_WnZ
+tv3$Y
+y`Y@
+fk:@
+aAb{
+#|bsG
+OWCb
+'}.0
+4LSwe
+vLqjp
+c]8{
+[@fhq-
+C(z?U
+HKp:D
+`=Sc
+}7;========== the
+$3/y
+>RYV
+r:+YS
+l|-n
+G,rD%_
+@ttb:
+o!2D
+`f*
+s0q6;
+<rOz
+cG}RK&
+b_cZ
+)oO#5
+-c=,
+\(\(
+=9lj
+1R7h
+pI9d
+Xzmb!
+CexJ]
+6-JycW
+GMH@!
+NgEU
+BIQ7
+%4KyMB
+O+po
+|KK2.
+G)IT
+fS5`
+sf9y	A
+$ViS
+`f:r]
+W;GrGH
+y5	C4
+daZ-
+k0?Z
+J,C{
+u7FD'
+E~*6
+fT1<
+@ j,~
+%1o-
+X(Mt
+&+E
+1d^]6-
+========== password
+(4K3
+ZKbg}z$
+0;nQ!
+-%N8
+9K]|
+7O&,
+83lW
+$ ]w
+h@k.
+^vx
+;n#*
+<aVu
+IZJ9^
+$B33iH
+(!#.
+/7c~F
+%HjS
+R8m}w
+Oj(%qy=
+)PcYa
+	/rG%
+========== is
+'vHS8,
+N,qOK
+Wn4y
+J[f]"
+x KA
+R$2-
+(U!x.
+	2_~#
+<Qg
+>dP8
+?n:8.Wm
+ckL^
+YJ"N,
+g1aSD
+dRfb
+'2F@{f
+b0'#}
+gTvlG.
+Nr^\
+N.5	,#
+V )8
+/\d{
+m RI
+(0g_3
+D]!F
+Dm#h
+y8R
+	5}@A
+;2DD
+]-;@
+dU5]
+M	J`
+c53'
+iFv9P_
+^j^j
+>.d+
+%)q-1
+9u!Dw(
+dNLgc
+S=/D
+=av|
+V`Y6DCT,@
++@n@
+0=6%J3^7
+GdYz;*
+|ZV	1
+p/I|E
+t_qS
+v#}n
+[([Hx!
+X|}2
+2Hk0
+9nDQ
+Ne-wN
+M)g9
+#(^g]m
+aI7c72|
+G'SZ
+%gSES
+'/P3:
+bD8sp
+@X6m
+^BPv
+ab={
+8R&L
+.xo}
+(,l#
+hdqo
+`O>X4
+yR9Y/
+c}.s
+B=e"
+W:;Jo
+|5Z*
+f(ac
+4nAM
++3d .|
+s+^tf
+E/4|
+xS2&
+p}qEMK
+teqi|X;^
+4T%KZ
+4%?5
+H)yy
+>]8i
+ik<T
+>Tc'
+1{_e41
+6?>!gU
+L'S<,
+CUnb
+qdyd
+~_Gb
+3x3U
+TyAB
+6xHq
+SFJW
+Yq!6
+<LJq
+5nO$$vp![.
+S.K3
+`{2
+|c%z
+{xl+N
+	'RSd
+]?a"
+X_7^
+:'RO
+Fy=W
+`.KdIX
+========== B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
+LjFCj
+X|&O
+...
+```
+
+> **Password for Bandit 10:** `B0s2khmbT9u0geKuOoVGW3JZKhndE3BG`
