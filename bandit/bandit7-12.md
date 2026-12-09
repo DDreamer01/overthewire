@@ -363,3 +363,26 @@ X|&O
 ```
 
 > **Password for Bandit 10:** `B0s2khmbT9u0geKuOoVGW3JZKhndE3BG`
+
+## Bandit 10
+
+**Connect:**
+
+```bash
+ssh bandit10@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `B0s2khmbT9u0geKuOoVGW3JZKhndE3BG`
+
+**Session:**
+
+```console
+bandit10@bandit:~$ ls
+data.txt
+bandit10@bandit:~$ cat data.txt
+VGhlIHBhc3N3b3JkIGlzIHBZZk9ZNkh3VXNEajVyTDlVdnloVTdNQ212OHZONVJvCg==
+bandit10@bandit:~$ cat data.txt | base64 -d
+The password is pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
+```
+
+> **Password for Bandit 11:** `pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro`
