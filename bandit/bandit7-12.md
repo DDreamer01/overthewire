@@ -386,3 +386,26 @@ The password is pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
 ```
 
 > **Password for Bandit 11:** `pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro`
+
+## Bandit 11
+
+**Connect:**
+
+```bash
+ssh bandit11@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro`
+
+**Session:**
+
+```console
+bandit11@bandit:~$ ls
+data.txt
+bandit11@bandit:~$ cat data.txt
+Gur cnffjbeq vf TEBbmJCB8DlA0zTewHxVQ0JPLxMvDkeA
+bandit11@bandit:~$ cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
+The password is GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
+```
+
+> **Password for Bandit 12:** `GROozWPO8QyN0mGrjUkID0WCYkZiQxrN`
