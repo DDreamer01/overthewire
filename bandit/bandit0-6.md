@@ -74,6 +74,14 @@ bandit2@bandit:~$ cat "./--spaces in this filename--"
 **Connect:**
 
 ```bash
+ssh bandit3@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME`
+
+**Session:**
+
+```console
 bandit3@bandit:~$ ls
 inhere
 bandit3@bandit:~$ cd inhere/
@@ -84,3 +92,36 @@ xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
 ```
 
 > **Password for Bandit 4:** `xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq`
+
+## Bandit 4
+
+**Connect:**
+
+```bash
+ssh bandit4@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq`
+
+**Session:**
+
+```console
+bandit4@bandit:~$ ls
+inhere
+bandit4@bandit:~$ cd inhere/
+bandit4@bandit:~/inhere$ ls
+-file00  -file01  -file02  -file03  -file04  -file05  -file06  -file07  -file08  -file09
+bandit4@bandit:~/inhere$ file ./-file0*
+./-file00: data
+./-file01: data
+./-file02: data
+./-file03: data
+./-file04: data
+./-file05: data
+./-file06: data
+./-file07: ASCII text
+./-file08: data
+./-file09: data
+bandit4@bandit:~/inhere$ cat ./-file07
+6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+```
