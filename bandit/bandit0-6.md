@@ -126,6 +126,8 @@ bandit4@bandit:~/inhere$ cat ./-file07
 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
 ```
 
+**Password for Bandit 5:** `6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG`
+
 ## Bandit 5
 
 **Connect:**
@@ -177,3 +179,26 @@ bandit5@bandit:~/inhere$ ls -l ./maybehere07/.file2
 bandit5@bandit:~/inhere$ cat ./maybehere07/.file2
 pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
 ```
+
+> **Password for Bandit 6:** `pXa26xhMWaC2SvDotA4r9EgZkulOeSBW`
+
+## Bandit 6
+
+**Connect:** `ssh bandit6@bandit.labs.overthewire.org -p 2220`
+
+**Password:** `pXa26xhMWaC2SvDotA4r9EgZkulOeSBW`
+
+**Session:**
+
+```console
+bandit6@bandit:~$ ls
+bandit6@bandit:~$ man find
+bandit6@bandit:~$ find / -user bandit7 -group bandit6 -size 33c 2> /dev/null
+/var/lib/dpkg/info/bandit7.password
+bandit6@bandit:~$ ls -l /var/lib/dpkg/info/bandit7.password
+-rw-r----- 1 bandit7 bandit6 33 Oct 25 13:37 /var/lib/dpkg/info/bandit7.password
+bandit6@bandit:~$ cat /var/lib/dpkg/info/bandit7.password
+Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
+```
+
+> **Password for Bandit 6:** `Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3`
