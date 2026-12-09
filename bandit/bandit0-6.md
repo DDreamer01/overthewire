@@ -126,7 +126,7 @@ bandit4@bandit:~/inhere$ cat ./-file07
 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
 ```
 
-**Password for Bandit 5:** `6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG`
+> **Password for Bandit 5:** `6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG`
 
 ## Bandit 5
 
@@ -184,7 +184,11 @@ pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
 
 ## Bandit 6
 
-**Connect:** `ssh bandit6@bandit.labs.overthewire.org -p 2220`
+**Connect:**
+
+```bash
+ssh bandit6@bandit.labs.overthewire.org -p 2220
+```
 
 **Password:** `pXa26xhMWaC2SvDotA4r9EgZkulOeSBW`
 
@@ -201,4 +205,4 @@ bandit6@bandit:~$ cat /var/lib/dpkg/info/bandit7.password
 Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
 ```
 
-> **Password for Bandit 6:** `Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3`
+> **Password for Bandit 7:** `Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3`
