@@ -80,3 +80,24 @@ pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
 ```
 
 > **Password for Bandit 15:** `pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7`
+
+## Bandit 15
+
+**Connect:**
+
+```bash
+ssh bandit15@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7`
+
+**Session:**
+
+```console
+bandit15@bandit:/etc/bandit_pass$ ncat --ssl localhost 30001
+pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
+Correct!
+kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
+```
+
+> **Password for Bandit 16:** `kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V`
