@@ -169,3 +169,49 @@ chmod 600 sshkey.private
 Like the other lab, copy and save the private key to a file on your local machine and set permissions to 600
 
 > **Password for Bandit 17:** `sshkey.private`
+
+## Bandit 17
+
+**Connect:**
+
+```bash
+ssh bandit17@bandit.labs.overthewire.org -p 2220 -i sshkey.private
+```
+
+**Password:** `sskey.private`
+
+**Session:**
+
+```console
+bandit17@bandit:~$ head passwords.new passwords.old
+==> passwords.new <==
+H5xIzM6PQAYyoMOkhrwF9QvHVdmLxjUM
+0DuUhGHW1WewGvIyp1SnSOTNkiWotJs4
+khL1vwWPFfJ0gLZxBeybaFOHbTYvJ2Kj
+OABJwtDs0wgqlUyTYHaXQoWSBwaaBHJp
+XQpiPM7nHldUrIhS0Cn1EsnAtJvOvzOM
+vfiFgbNmbVVP5hwL1ksRyZ52gcWmMeCd
+8TvK68g6LqmJoTHlGZ5dqemDDaH6tFcV
+qe1vYwGahCMhGDNJ6OybzGAP7wVHAKno
+Ch7gAjwQnAOqUW4fOw61ulPYngOPc4mn
+Fm6YeEDeBVqCgKmNrlQQGNQWNA309wzH
+
+==> passwords.old <==
+H5xIzM6PQAYyoMOkhrwF9QvHVdmLxjUM
+0DuUhGHW1WewGvIyp1SnSOTNkiWotJs4
+khL1vwWPFfJ0gLZxBeybaFOHbTYvJ2Kj
+OABJwtDs0wgqlUyTYHaXQoWSBwaaBHJp
+XQpiPM7nHldUrIhS0Cn1EsnAtJvOvzOM
+vfiFgbNmbVVP5hwL1ksRyZ52gcWmMeCd
+8TvK68g6LqmJoTHlGZ5dqemDDaH6tFcV
+qe1vYwGahCMhGDNJ6OybzGAP7wVHAKno
+Ch7gAjwQnAOqUW4fOw61ulPYngOPc4mn
+Fm6YeEDeBVqCgKmNrlQQGNQWNA309wzH
+bandit17@bandit:~$ diff passwords.new passwords.old
+42c42
+< OQxXZjELndr90zuhOTDYBEomI0SZITXI
+---
+> 1WJHmb0k7TH4piWp9Pd0lsruErLQZrR9
+```
+
+> **Password for Bandit 18:** `OQxXZjELndr90zuhOTDYBEomI0SZITXI`
