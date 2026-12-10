@@ -101,3 +101,71 @@ kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
 ```
 
 > **Password for Bandit 16:** `kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V`
+
+## Bandit 16
+
+**Connect:**
+
+```bash
+ssh bandit16@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V`
+
+**Session:**
+
+```console
+bandit16@bandit:~$ whatis nmap
+nmap (1)             - Network exploration tool and security / port scanner
+bandit16@bandit:~$ nmap -p 31000-32000 -sV localhost
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-10 08:44 +0000
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00012s latency).
+Other addresses for localhost (not scanned): ::1
+Not shown: 996 closed tcp ports (conn-refused)
+PORT      STATE SERVICE     VERSION
+31046/tcp open  echo
+31518/tcp open  ssl/echo
+31691/tcp open  echo
+31790/tcp open  ssl/unknown
+31960/tcp open  echo
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port31790-TCP:V=7.98%T=SSL%I=7%D=12/10%Time=6B1A6696%P=x86_64-pc-linux-
+SF:gnu%r(GenericLines,32,"Wrong!\x20Please\x20enter\x20the\x20correct\x20c
+SF:urrent\x20password\.\n")%r(GetRequest,32,"Wrong!\x20Please\x20enter\x20
+SF:the\x20correct\x20current\x20password\.\n")%r(HTTPOptions,32,"Wrong!\x2
+SF:0Please\x20enter\x20the\x20correct\x20current\x20password\.\n")%r(RTSPR
+SF:equest,32,"Wrong!\x20Please\x20enter\x20the\x20correct\x20current\x20pa
+SF:ssword\.\n")%r(Help,32,"Wrong!\x20Please\x20enter\x20the\x20correct\x20
+SF:current\x20password\.\n")%r(FourOhFourRequest,32,"Wrong!\x20Please\x20e
+SF:nter\x20the\x20correct\x20current\x20password\.\n")%r(LPDString,32,"Wro
+SF:ng!\x20Please\x20enter\x20the\x20correct\x20current\x20password\.\n")%r
+SF:(SIPOptions,32,"Wrong!\x20Please\x20enter\x20the\x20correct\x20current\
+SF:x20password\.\n");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 122.80 seconds
+
+bandit16@bandit:~$ echo "kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V" | openssl s_client -connect localhost:31790 -quiet
+Connecting to 127.0.0.1
+Can't use SSL_get_servername
+depth=0 CN=SnakeOil
+verify error:num=18:self-signed certificate
+verify return:1
+depth=0 CN=SnakeOil
+verify return:1
+Correct!
+[redacted: SSH private key]
+
+```
+
+**Locally:**
+
+```bash
+❯ nvim sshkey.private
+chmod 600 sshkey.private
+```
+
+Like the other lab, copy and save the private key to a file on your local machine and set permissions to 600
+
+> **Password for Bandit 17:** `sshkey.private`
