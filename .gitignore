@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.private
+sshkey*
+id_rsa*
+id_ed25519*
