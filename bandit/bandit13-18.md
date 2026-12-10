@@ -215,3 +215,40 @@ bandit17@bandit:~$ diff passwords.new passwords.old
 ```
 
 > **Password for Bandit 18:** `OQxXZjELndr90zuhOTDYBEomI0SZITXI`
+
+## Bandit 18
+
+**Connect:**
+
+```bash
+ssh bandit18@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `OQxXZjELndr90zuhOTDYBEomI0SZITXI`
+
+**Session:**
+
+```console
+...
+
+Byebye !
+Connection to bandit.labs.overthewire.org closed.
+
+ssh bandit18@bandit.labs.overthewire.org -p 2220 "/bin/bash --noprofile --norc"
+                         _                     _ _ _
+                        | |__   __ _ _ __   __| (_) |_
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+
+
+                      This is an OverTheWire game server.
+            More information on http://www.overthewire.org/wargames
+
+backend: gibson-1
+bandit18@bandit.labs.overthewire.org's password:
+cat readme
+KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI
+```
+
+> **Password for Bandit 19:** `KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI`
