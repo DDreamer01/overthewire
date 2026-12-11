@@ -1,4 +1,4 @@
-# OverTheWire Bandit 31-34
+# OverTheWire Bandit 31-33
 
 ## Bandit 31
 
@@ -88,4 +88,30 @@ $ cat /etc/bandit_pass/bandit33
 u4P2CyPOwPGLe94RdD9Uo2FxFwvnFswM
 ```
 
-> **:Password for Bandit 33:** `u4P2CyPOwPGLe94RdD9Uo2FxFwvnFswM`
+> **Password for Bandit 33:** `u4P2CyPOwPGLe94RdD9Uo2FxFwvnFswM`
+
+## Bandit 33
+
+**Connect:**
+
+```bash
+ssh bandit33@bandit.labs.overthewire.org -p 2220
+```
+
+**Password:** `u4P2CyPOwPGLe94RdD9Uo2FxFwvnFswM`
+
+**Session:**
+
+```console
+bandit33@bandit:~$ ls
+README.txt
+bandit33@bandit:~$ cat README.txt
+Congratulations on solving the last level of this game!
+
+At this moment, there are no more levels to play in this game. However, we are constantly working
+on new levels and will most likely expand this game with more levels soon.
+Keep an eye out for an announcement on our usual communication channels!
+In the meantime, you could play some of our other wargames.
+
+If you have an idea for an awesome new level, please let us know!
+```
