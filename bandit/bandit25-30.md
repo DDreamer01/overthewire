@@ -182,4 +182,64 @@ index 42331d9..5c6457b 100644
 +- password: xxxxxxxxxx
 ```
 
-> **Password for bandit 29:** `Em7eGtqaMySwNFjCpwzzHhLhospOcdt0`
+> **Password for Bandit 29:** `Em7eGtqaMySwNFjCpwzzHhLhospOcdt0`
+
+## Bandit 29
+
+**Connect:**
+
+```bash
+git clone ssh://bandit29-git@bandit.labs.overthewire.org:2220/home/bandit29-git/repo
+```
+
+**Password:** `Em7eGtqaMySwNFjCpwzzHhLhospOcdt0`
+
+**Session:**
+
+```console
+remote: Enumerating objects: 16, done.
+remote: Counting objects: 100% (16/16), done.
+remote: Compressing objects: 100% (11/11), done.
+remote: Total 16 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (16/16), done.
+Resolving deltas: 100% (2/2), done.
+❯ cd repo
+❯ ls -l
+total 4
+-rw-rw-r-- 1 dreamer dreamer 131 Dec 11 13:27 README.md
+❯ cat README.md
+# Bandit Notes
+Some notes for bandit30 of bandit.
+
+## credentials
+
+- username: bandit30
+- password: <no passwords in production!>
+
+git branch -a
+* master
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/dev
+  remotes/origin/master
+  remotes/origin/sploits-dev
+
+git log --all -p
+commit 8ec20d1b06a44f0273bc6f1871f3ce73d569fed0 (origin/dev)
+Author: Morla Porla <morla@overthewire.org>
+Date:   Sun Oct 25 13:37:26 2026 +0000
+
+    add data needed for development
+
+diff --git a/README.md b/README.md
+index 1af21d3..d395d04 100644
+--- a/README.md
++++ b/README.md
+@@ -4,5 +4,5 @@ Some notes for bandit30 of bandit.
+ ## credentials
+
+ - username: bandit30
+-- password: <no passwords in production!>
++- password: jq9Dfg2rXsfYsWMgFuKlXhphjdH7USgX
+```
+
+> **Password for Bandit 30:** `jq9Dfg2rXsfYsWMgFuKlXhphjdH7USgX`
