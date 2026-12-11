@@ -107,3 +107,79 @@ The password to the next level is: y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ
 ```
 
 > **Password for Bandit 28:** `y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ`
+
+## Bandit 28
+
+**Connect:**
+
+```bash
+git clone ssh://bandit28-git@bandit.labs.overthewire.org:2220/home/bandit28-git/repo
+```
+
+**Password:** `y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ`
+
+**Session:**
+
+```console
+remote: Enumerating objects: 9, done.
+remote: Counting objects: 100% (9/9), done.
+remote: Compressing objects: 100% (6/6), done.
+remote: Total 9 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (9/9), done.
+Resolving deltas: 100% (2/2), done.
+❯ ls -l
+total 0
+drwxrwxr-x 3 dreamer dreamer 80 Dec 11 13:19 repo
+❯ cd repo
+❯ ls -l
+total 4
+-rw-rw-r-- 1 dreamer dreamer 111 Dec 11 13:19 README.md
+❯ cat README.md
+# Bandit Notes
+Some notes for level29 of bandit.
+
+## credentials
+
+- username: bandit29
+- password: xxxxxxxxxx
+
+git log
+commit 801b85fdfda35a72bed5cf6fad21fce92d76dcc9 (HEAD -> master, origin/master, origin/HEAD)
+Author: Morla Porla <morla@overthewire.org>
+Date:   Sun Oct 25 13:37:24 2026 +0000
+
+    fix info leak
+
+commit df10da19c2625f7c59e071e16030bd587d8c409d
+Author: Morla Porla <morla@overthewire.org>
+Date:   Sun Oct 25 13:37:24 2026 +0000
+
+    add missing data
+
+commit 388bcd3bd1bd2a6d07570282372dcc4653fe9649
+Author: Ben Dover <noone@overthewire.org>
+Date:   Sun Oct 25 13:37:24 2026 +0000
+
+    initial commit of README.md
+
+git show 801b85fdfda35a72bed5cf6fad21fce92d76dcc9
+
+commit 801b85fdfda35a72bed5cf6fad21fce92d76dcc9 (HEAD -> master, origin/master, origin/HEAD)
+Author: Morla Porla <morla@overthewire.org>
+Date:   Sun Oct 25 13:37:24 2026 +0000
+
+    fix info leak
+
+diff --git a/README.md b/README.md
+index 42331d9..5c6457b 100644
+--- a/README.md
++++ b/README.md
+@@ -4,5 +4,5 @@ Some notes for level29 of bandit.
+ ## credentials
+
+ - username: bandit29
+-- password: Em7eGtqaMySwNFjCpwzzHhLhospOcdt0
++- password: xxxxxxxxxx
+```
+
+> **Password for bandit 29:** `Em7eGtqaMySwNFjCpwzzHhLhospOcdt0`
