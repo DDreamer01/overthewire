@@ -243,3 +243,42 @@ index 1af21d3..d395d04 100644
 ```
 
 > **Password for Bandit 30:** `jq9Dfg2rXsfYsWMgFuKlXhphjdH7USgX`
+
+## Bandit 30
+
+**Connect:**
+
+```bash
+git clone ssh://bandit30-git@bandit.labs.overthewire.org:2220/home/bandit30-git/repo
+```
+
+**Password:** `jq9Dfg2rXsfYsWMgFuKlXhphjdH7USgX`
+
+**Session:**
+
+```console
+bandit30-git@bandit.labs.overthewire.org's password:
+remote: Enumerating objects: 4, done.
+remote: Counting objects: 100% (4/4), done.
+remote: Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (4/4), done.
+❯ ls -l
+total 0
+drwxrwxr-x 3 dreamer dreamer 80 Dec 11 13:52 repo
+❯ cd repo
+❯ ls -l
+total 4
+-rw-rw-r-- 1 dreamer dreamer 30 Dec 11 13:52 README.md
+❯ cat README.md
+just an epmty file... muahaha
+
+❯ git show-ref
+95fc519a42e9776d4a68c68de2c0f8e3931e09c5 refs/heads/master
+95fc519a42e9776d4a68c68de2c0f8e3931e09c5 refs/remotes/origin/HEAD
+95fc519a42e9776d4a68c68de2c0f8e3931e09c5 refs/remotes/origin/master
+6a76bc87a774031428feb5cc910568293c335545 refs/tags/secret
+❯ git show 6a76bc87a774031428feb5cc910568293c335545
+82NkymblpGBYmIXG6ZQ8YldBYstHpfUf
+```
+
+> **Password for Bandit 31:** `82NkymblpGBYmIXG6ZQ8YldBYstHpfUf`
