@@ -67,3 +67,43 @@ STJLJBRRphMxKB392CT4iOr5CbzPU9ER
 ```
 
 > **Password for Bandit 27:** `STJLJBRRphMxKB392CT4iOr5CbzPU9ER`
+
+## Bandit 27
+
+**Connect:**
+
+```bash
+$ cd /tmp
+$ mkdir -p overthewire/bandit
+$ cd overthewire/bandit
+
+git clone ssh://bandit27-git@bandit.labs.overthewire.org:2220/home/bandit27-git/repo
+```
+
+**Password:** `STJLJBRRphMxKB392CT4iOr5CbzPU9ER`
+
+**Session:**
+
+```console
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+❯ ls -la
+total 0
+drwxrwxr-x 3 dreamer dreamer 60 Dec 11 13:09 .
+drwxrwxr-x 3 dreamer dreamer 60 Dec 11 13:06 ..
+drwxrwxr-x 3 dreamer dreamer 80 Dec 11 13:10 repo
+❯ cd repo
+❯ ls -la
+total 4
+drwxrwxr-x 3 dreamer dreamer  80 Dec 11 13:10 .
+drwxrwxr-x 3 dreamer dreamer  60 Dec 11 13:09 ..
+drwxrwxr-x 7 dreamer dreamer 240 Dec 11 13:10 .git
+-rw-rw-r-- 1 dreamer dreamer  68 Dec 11 13:10 README
+❯ cat README
+The password to the next level is: y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ
+```
+
+> **Password for Bandit 28:** `y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ`
