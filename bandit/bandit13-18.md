@@ -178,7 +178,7 @@ Like the other lab, copy and save the private key to a file on your local machin
 ssh bandit17@bandit.labs.overthewire.org -p 2220 -i sshkey.private
 ```
 
-**Password:** `sskey.private`
+**Password:** `sshkey.private`
 
 **Session:**
 
